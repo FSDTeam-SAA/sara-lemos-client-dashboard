@@ -38,6 +38,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
-config.bat
 branch_structure.json
  
+
+# env files (secrets) - restored after malware removed the rule
+.env
+.env.*
+!.env.example
